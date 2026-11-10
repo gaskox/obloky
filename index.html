@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="sk" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Obloky.sk | Okná pre rodinné domy, Košický a Prešovský kraj</title>
+<meta name="description" content="Nové okná aj s prácami okolo nich. Demontáž, odvoz, montáž, tesnenie a murárske začistenie ostení robí 1 firma. Zameranie zadarmo, Košický a Prešovský kraj.">
+<!-- Pred spustením reklám a ostrým nasadením zmaž tento riadok. Kým sú v texte [DOPLNIŤ], stránka nemá byť v Google. -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="assets/logo-obloky.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.className = 'has-js';</script>
+</head>
+<body>
+
+<!-- ============ VSTUP (obrazovka 1): jedna otázka, po kliku sa zobrazí hlavná stránka ============ -->
+<div class="vstup" id="vstup" role="dialog" aria-modal="true" aria-labelledby="vstup-q">
+  <div class="vstup__left">
+    <span class="logo">
+      <svg width="32" height="32" viewBox="0 0 64 64" aria-hidden="true"><path d="M4 10a6 6 0 0 1 6-6h50v16H20v40H4z" fill="#1C1917"/><path d="M5 5l15 15" stroke="#FFFFFF" stroke-width="2.5"/><rect x="27" y="27" width="33" height="33" rx="5" fill="#FDE047"/></svg>
+      <span class="logo__txt">Obloky.sk</span>
+    </span>
+    <a class="vstup__call-mobile btn btn--yellow btn--sm" href="#" data-doplnit="telefón">Zavolať</a>
+    <div class="vstup__intro">
+      <p class="vstup__region">Košický a&nbsp;Prešovský kraj</p>
+      <p class="vstup__h">Okná do rodinného domu aj s&nbsp;prácami okolo nich</p>
+      <p class="vstup__lead">Demontáž, odvoz, montáž, tesnenie aj murárske začistenie ostení robí 1&nbsp;firma.</p>
+    </div>
+    <div class="vstup__phone">
+      <span>Radšej zavoláte?</span>
+      <a href="#" data-doplnit="telefón">[DOPLNIŤ: telefón]</a>
+    </div>
+  </div>
+  <section class="vstup__right" aria-labelledby="vstup-q">
+    <h2 id="vstup-q">Kam potrebujete okná?</h2>
+    <div class="vstup__choices">
+      <button type="button" data-objekt="vymena">Výmena okien v&nbsp;rodinnom dome</button>
+      <button type="button" data-objekt="novostavba">Novostavba rodinného domu</button>
+      <button type="button" data-objekt="rekonstrukcia">Kompletná rekonštrukcia domu</button>
+      <button type="button" data-objekt="ine">Iné (byt, firma)</button>
+    </div>
+    <p class="vstup__note">Zameranie a&nbsp;ponuka zadarmo. Ozveme sa do 1&nbsp;pracovného dňa.</p>
+  </section>
+</div>
+
+<!-- ============ HLAVNÁ STRÁNKA (obrazovka 2) ============ -->
+<div class="page" id="page">
+
+  <section class="hero">
+    <picture class="hero__bg">
+      <source media="(max-width: 959px)" srcset="assets/hero-dom-mobil.jpg">
+      <img src="assets/hero-dom.jpg" alt="Rodinný dom s veľkými presklenými stenami" fetchpriority="high">
+    </picture>
+    <div class="hero__shade"></div>
+
+    <nav class="nav" aria-label="Hlavné menu">
+      <a class="nav__brand" href="#page" aria-label="Obloky.sk, na začiatok">
+        <svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><path d="M4 10a6 6 0 0 1 6-6h50v16H20v40H4z" fill="#1C1917"/><path d="M5 5l15 15" stroke="#FFFFFF" stroke-width="2.5"/><rect x="27" y="27" width="33" height="33" rx="5" fill="#FDE047"/></svg>
+        <span>Obloky.sk</span>
+      </a>
+      <div class="nav__links" id="nav-links">
+        <a href="#recenzie" data-nav-recenzie hidden>Recenzie</a>
+        <a href="#co-robime">Čo robíme</a>
+        <a href="#ako">Ako to funguje</a>
+        <a href="#o-nas">O&nbsp;nás</a>
+        <a href="#otazky">Otázky</a>
+        <a class="nav__phone-in-menu" href="#" data-doplnit="telefón">[DOPLNIŤ: telefón]</a>
+      </div>
+      <a class="nav__phone" href="#" data-doplnit="telefón">[DOPLNIŤ: telefón]</a>
+      <a class="btn btn--yellow btn--nav" href="#kviz">Získať ponuku</a>
+      <button class="nav__burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <div class="hero__grid">
+      <div class="hero__copy">
+        <span class="hero__tag" id="hero-tag" hidden><span id="hero-tag-txt"></span> <a href="?" id="zmenit">zmeniť</a></span>
+        <h1 class="hero__h1">Nové okná aj s&nbsp;prácami okolo nich</h1>
+        <p class="hero__lead">Staré okná demontujeme a&nbsp;odvezieme, nové namontujeme a&nbsp;ostenia murársky začistíme. V&nbsp;ponuke vidíte každú položku.</p>
+        <ul class="hero__checks">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Zameranie zadarmo</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Platba 60&nbsp;% a&nbsp;40&nbsp;%</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Košický a&nbsp;Prešovský kraj</li>
+        </ul>
+        <a class="btn btn--yellow btn--lg hero__call" href="#" data-doplnit="telefón">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Zavolať [DOPLNIŤ: telefón]
+        </a>
+      </div>
+
+      <section class="form-card" id="kviz" aria-labelledby="form-h">
+        <h2 id="form-h">Napíšte nám, čo potrebujete</h2>
+        <p class="form-card__lead">Ozveme sa do 1&nbsp;pracovného dňa a&nbsp;dohodneme zameranie.</p>
+        <form id="dopyt" name="dopyt" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+          <input type="hidden" name="form-name" value="dopyt">
+          <input type="hidden" name="objekt" id="f-objekt" value="">
+          <p class="hp" aria-hidden="true"><label>Nevypĺňať: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+          <div class="form-grid">
+            <label class="field">Meno
+              <input type="text" name="meno" autocomplete="name" required>
+              <span class="field__err" aria-live="polite"></span>
+            </label>
+            <label class="field">Obec alebo PSČ
+              <input type="text" name="obec" autocomplete="postal-code" required>
+              <span class="field__err" aria-live="polite"></span>
+            </label>
+            <label class="field">Telefón
+              <input type="tel" name="telefon" autocomplete="tel" inputmode="tel" placeholder="0901 234 567" required>
+              <span class="field__err" aria-live="polite"></span>
+            </label>
+            <label class="field"><span>E-mail <span class="opt">(nepovinný)</span></span>
+              <input type="email" name="email" autocomplete="email">
+              <span class="field__err" aria-live="polite"></span>
+            </label>
+          </div>
+          <label class="field">Správa
+            <textarea name="sprava" rows="4" placeholder="Napríklad: 8 okien a balkónové dvere, dom z roku 1985, chceli by sme na jar."></textarea>
+          </label>
+          <label class="consent">
+            <input type="checkbox" name="suhlas" value="ano" required>
+            <span>Súhlasím so spracovaním údajov na účel prípravy ponuky. <a href="#" data-todo="stránka Ochrana údajov">Ochrana údajov</a></span>
+          </label>
+          <span class="field__err field__err--consent" aria-live="polite"></span>
+          <button type="submit" class="btn btn--yellow btn--lg btn--block">Odoslať správu</button>
+          <p class="form-msg" id="form-msg" role="status" aria-live="polite" hidden></p>
+        </form>
+        <div class="form-ok" id="form-ok" hidden>
+          <h3>Ďakujeme, správu sme dostali.</h3>
+          <p>Ozveme sa do 1&nbsp;pracovného dňa a&nbsp;dohodneme zameranie.</p>
+        </div>
+      </section>
+    </div>
+
+    <div class="marquee" aria-label="Profily a dodávateľ, s ktorými pracujeme">
+      <div class="marquee__track" id="marquee-track">
+        <div class="marquee__set">
+          <img src="assets/logo-aluplast-biele.png" alt="Aluplast" style="--h:32px">
+          <img src="assets/logo-decco-biele.png" alt="Decco" style="--h:18px">
+          <img src="assets/logo-fezanova-biele.png" alt="Fezanova" style="--h:17px">
+          <img src="assets/logo-salamander-biele.png" alt="Salamander" style="--h:17px">
+          <img src="assets/logo-veka-biele.png" alt="VEKA" style="--h:36px">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recenzie sú skryté, kým nie sú skutočné Google recenzie. Zobraz: odstráň atribút hidden zo <section> aj z odkazu v menu (data-nav-recenzie).
+       Texty, mená a fotky nižšie sú len ukážka rozloženia a nesmú ísť živo. -->
+  <section class="recenzie" id="recenzie" aria-labelledby="rec-h" hidden>
+    <div class="head">
+      <h2 id="rec-h">Čo o&nbsp;nás píšu na Google</h2>
+      <p class="head__note">Ukážka rozloženia. Mená a&nbsp;fotky sú zástupné, texty a&nbsp;hodnotenie doplníme zo skutočných recenzií na Google.</p>
+    </div>
+    <div class="rec-list" id="rec-list">
+      <article class="rec">
+        <svg class="stars" viewBox="0 0 120 24" role="img" aria-label="Ukážka hodnotenia"><g fill="#FACC15"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.5,22 12,18 5.5,22 7.5,14.5 2,9.5 9,9"/><polygon transform="translate(24 0)" points="12,2 15,9 22,9.5 16.5,14.5 18.5,22 12,18 5.5,22 7.5,14.5 2,9.5 9,9"/><polygon transform="translate(48 0)" points="12,2 15,9 22,9.5 16.5,14.5 18.5,22 12,18 5.5,22 7.5,14.5 2,9.5 9,9"/><polygon transform="translate(72 0)" points="12,2 15,9 22,9.5 16.5,14.5 18.5,22 12,18 5.5,22 7.5,14.5 2,9.5 9,9"/><polygon transform="translate(96 0)" points="12,2 15,9 22,9.5 16.5,14.5 18.5,22 12,18 5.5,22 7.5,14.5 2,9.5 9,9"/></g></svg>
+        <p>Ukážkový text recenzie. Zákazník tu vlastnými slovami opíše, ako prebehlo zameranie a&nbsp;montáž a&nbsp;ako vyzerali ostenia po nej.</p>
+        <div class="rec__who"><img src="assets/recenzia-beata.jpg" alt="" width="44" height="44"><span>Beata, Košice</span></div>
+      </article>
+      <article class="rec">
+        <svg class="stars" viewBox="0 0 120 24" role="img" aria-label="Ukážka hodnotenia"><g fill="#FACC15"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.5,22 12,18 5.5,22 7.5,14.5 2,9.5 9,9"/><polygon transform="translate(24 0)" points="12,2 15,9 22,9.5 16.5,14.5 18.5,22 12,18 5.5,22 7.5,14.5 2,9.5 9,9"/><polygon transform="translate(48 0)" points="12,2 15,9 22,9.5 16.5,14.5 18.5,22 12,18 5.5,22 7.5,14.5 2,9.5 9,9"/><polygon transform="translate(72 0)" points="12,2 15,9 22,9.5 16.5,14.5 18.5,22 12,18 5.5,22 7.5,14.5 2,9.5 9,9"/><polygon transform="translate(96 0)" points="12,2 15,9 22,9.5 16.5,14.5 18.5,22 12,18 5.5,22 7.5,14.5 2,9.5 9,9"/></g></svg>
+        <p>Ukážkový text recenzie. Zákazník tu vlastnými slovami opíše, ako prebehlo zameranie a&nbsp;montáž a&nbsp;ako vyzerali ostenia po nej.</p>
+        <div class="rec__who"><img src="assets/recenzia-marian.jpg" alt="" width="44" height="44"><span>Marian, Prešov</span></div>
+      </article>
+      <article class="rec">
+        <svg class="stars" viewBox="0 0 120 24" role="img" aria-label="Ukážka hodnotenia"><g fill="#FACC15"><polygon points="12,2 15,9 22,9.5 16.5,14.5 18.5,22 12,18 5.5,22 7.5,14.5 2,9.5 9,9"/><polygon transform="translate(24 0)" points="12,2 15,9 22,9.5 16.5,14.5 18.5,22 12,18 5.5,22 7.5,14.5 2,9.5 9,9"/><polygon transform="translate(48 0)" points="12,2 15,9 22,9.5 16.5,14.5 18.5,22 12,18 5.5,22 7.5,14.5 2,9.5 9,9"/><polygon transform="translate(72 0)" points="12,2 15,9 22,9.5 16.5,14.5 18.5,22 12,18 5.5,22 7.5,14.5 2,9.5 9,9"/><polygon transform="translate(96 0)" points="12,2 15,9 22,9.5 16.5,14.5 18.5,22 12,18 5.5,22 7.5,14.5 2,9.5 9,9"/></g></svg>
+        <p>Ukážkový text recenzie. Zákazník tu vlastnými slovami opíše, ako prebehlo zameranie a&nbsp;montáž a&nbsp;ako vyzerali ostenia po nej.</p>
+        <div class="rec__who"><img src="assets/recenzia-lucia.jpg" alt="" width="44" height="44"><span>Lucia, Prešov</span></div>
+      </article>
+    </div>
+    <div class="dots" id="rec-dots" aria-hidden="true"></div>
+    <a class="btn btn--yellow btn--lg rec__cta" href="#kviz">Chcem nezáväznú ponuku</a>
+  </section>
+
+  <section class="okna" id="co-robime" aria-labelledby="okna-h">
+    <hr class="rule">
+    <div class="head">
+      <h2 id="okna-h">Aké okná montujeme</h2>
+      <p class="head__sub">3 typy. Pri zameraní poradíme, ktorý sa hodí do vášho domu.</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <img src="assets/okno-plast.jpg" alt="Presklená terasa s posuvnými dverami v dekore dreva" loading="lazy">
+        <div class="card__body">
+          <h3>Plastové okná</h3>
+          <p>Na výmenu okien v&nbsp;rodinnom dome. Profily DECCO 82 a&nbsp;83 s&nbsp;trojsklom.</p>
+          <span class="chip">Uw od 0,88 W/m²K</span>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card__crop"><img src="assets/okno-hlinik.jpg" alt="Tmavé hliníkové terasové dvere na bielej fasáde rodinného domu" loading="lazy"></div>
+        <div class="card__body">
+          <h3>Hliníkové okná a&nbsp;dvere</h3>
+          <p>Do novostavieb a&nbsp;na moderné fasády. Systémy Aliplast Genesis 75 a&nbsp;90.</p>
+          <span class="chip">Tenké rámy, veľké sklá</span>
+        </div>
+      </article>
+      <article class="card">
+        <img src="assets/okno-portal.jpg" alt="Presklená stena otvorená na terasu" loading="lazy">
+        <div class="card__body">
+          <h3>Posuvné HS portály</h3>
+          <p>Na terasu a&nbsp;do obývačky. Hliníkový systém s&nbsp;hĺbkou 85&nbsp;mm.</p>
+          <span class="chip">Šírka do 6&nbsp;m</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="dostanete" id="ako" aria-labelledby="dost-h">
+    <div class="dost__left">
+      <h2 id="dost-h">Čo od nás dostanete</h2>
+      <dl class="rows">
+        <div class="row row--first"><dt>Všetko robí 1&nbsp;firma</dt><dd>Demontáž, odvoz, montáž, tesnenie aj murárske začistenie ostení.</dd></div>
+        <div class="row"><dt>Ponuka s&nbsp;rozpisom</dt><dd>Každá položka zvlášť, aj to, čo v&nbsp;cene nie je.</dd></div>
+        <div class="row"><dt>Zameranie zadarmo</dt><dd>Prídeme k&nbsp;vám domov a&nbsp;poradíme s&nbsp;profilom, sklom aj farbou.</dd></div>
+        <div class="row"><dt>Platba 60 a&nbsp;40</dt><dd>60&nbsp;% pri objednávke, 40&nbsp;% až po dodaní okien.</dd></div>
+        <div class="row"><dt>Dohodnutý termín</dt><dd>Potvrdíme ho až po overení u&nbsp;dodávateľa.</dd></div>
+        <div class="row"><dt>Hodnoty Uw na papieri</dt><dd>Z&nbsp;technického listu výrobcu pri každom profile.</dd></div>
+      </dl>
+    </div>
+    <div class="steps">
+      <h2>Ako to funguje</h2>
+      <ol>
+        <li><span class="steps__n">1</span><span><strong>Napíšete nám</strong><span>Formulárom alebo telefonicky. Ozveme sa do 1&nbsp;pracovného dňa.</span></span></li>
+        <li><span class="steps__n">2</span><span><strong>Zameriame a&nbsp;pošleme ponuku</strong><span>Zameranie u&nbsp;vás doma je zadarmo. Ponuka má rozpis každej položky.</span></span></li>
+        <li><span class="steps__n">3</span><span><strong>Namontujeme</strong><span>V&nbsp;dohodnutom termíne. Montáž trvá [DOPLNIŤ: počet dní].</span></span></li>
+      </ol>
+      <a class="btn btn--yellow btn--lg btn--block steps__cta" href="#kviz">Chcem nezáväznú ponuku</a>
+    </div>
+  </section>
+
+  <section class="onas" id="o-nas" aria-labelledby="onas-h">
+    <div class="onas__copy">
+      <h2 id="onas-h">Za Obloky.sk stojí stavebná firma</h2>
+      <p>Sme stavebná firma z&nbsp;východného Slovenska. Okná montujeme sami, aj s&nbsp;prácami okolo nich, preto vieme, ako má vyzerať ostenie po montáži.</p>
+      <p>Okná nám dodáva Fezanova z&nbsp;Prešova.</p>
+      <div class="seller">
+        <span class="seller__photo" aria-hidden="true"></span>
+        <span class="seller__txt"><strong>[DOPLNIŤ: meno predajcu]</strong><span>Predajca a&nbsp;technik zamerania. Ten vám zavolá.</span></span>
+      </div>
+    </div>
+    <div class="onas__photo" role="img" aria-label="Dočasná fotka, nahradiť fotkou tímu pri montáži" style="background-image:url(assets/o-nas-docasna.jpg)">
+      <span class="ph">[DOPLNIŤ: fotka tímu pri montáži]</span>
+    </div>
+  </section>
+
+  <section class="predpo" aria-labelledby="pp-h">
+    <hr class="rule">
+    <div class="head">
+      <h2 id="pp-h">Pred a&nbsp;po montáži</h2>
+      <p class="head__sub head__sub--sm">Zástupné rámiky. Sekcia sa zapne až od 3 realizácií.</p>
+    </div>
+    <div class="pp-grid">
+      <div class="pp"><div class="pp__pair"><div class="pp__a">Pred</div><div class="pp__b">Po</div></div><span>[DOPLNIŤ: obec, počet okien, profil]</span></div>
+      <div class="pp"><div class="pp__pair"><div class="pp__a">Pred</div><div class="pp__b">Po</div></div><span>[DOPLNIŤ: obec, počet okien, profil]</span></div>
+      <div class="pp"><div class="pp__pair"><div class="pp__a">Pred</div><div class="pp__b">Po</div></div><span>[DOPLNIŤ: obec, počet okien, profil]</span></div>
+    </div>
+    <a class="btn btn--yellow btn--lg pp__cta" href="#kviz">Chcem nezáväznú ponuku</a>
+  </section>
+
+  <section class="faq" id="otazky" aria-labelledby="faq-h">
+    <div class="faq__intro">
+      <h2 id="faq-h">Časté otázky</h2>
+      <p>Nenašli ste odpoveď? Zavolajte: <a href="#" data-doplnit="telefón">[DOPLNIŤ: telefón]</a></p>
+    </div>
+    <div class="faq__list">
+      <details open><summary>Koľko stojí výmena okien v&nbsp;rodinnom dome?</summary><p>Závisí od počtu a&nbsp;rozmerov okien, profilu a&nbsp;skla. Presnú cenu povieme po zameraní, ktoré je zadarmo. V&nbsp;ponuke uvidíte každú položku zvlášť.</p></details>
+      <details><summary>Ako dlho trvá montáž?</summary><p>[DOPLNIŤ: počet dní]. Termín potvrdíme až po overení u&nbsp;dodávateľa.</p></details>
+      <details><summary>Čo bude so starými oknami?</summary><p>Demontujeme ich a&nbsp;odvezieme. Demontáž aj odvoz sú v&nbsp;cene.</p></details>
+      <details><summary>Kto opraví omietku okolo okien?</summary><p>My. Murárske začistenie ostení je v&nbsp;cene. Parapety a&nbsp;upratanie účtujeme zvlášť.</p></details>
+      <details><summary>Ako sa platí?</summary><p>60&nbsp;% pri objednávke, 40&nbsp;% po dodaní okien. Zľavy ani akcie nerobíme.</p></details>
+      <details><summary>Akú záruku dávate?</summary><p>[DOPLNIŤ: záruka na profil, kovanie, sklo a&nbsp;montáž v&nbsp;rokoch]</p></details>
+      <details><summary>Pomôžete s&nbsp;dotáciou na okná?</summary><p>[DOPLNIŤ: pomáhate s&nbsp;dotáciou Obnov dom? áno alebo nie]</p></details>
+    </div>
+  </section>
+
+  <div class="cta-wrap">
+    <section class="cta" aria-labelledby="cta-h">
+      <div>
+        <h2 id="cta-h">Zistite, koľko budú stáť okná pre váš dom</h2>
+        <p>Zameranie a&nbsp;ponuka sú zadarmo a&nbsp;nezáväzné. Ozveme sa do 1&nbsp;pracovného dňa.</p>
+      </div>
+      <div class="cta__btns">
+        <a class="btn btn--dark btn--xl" href="#kviz">Napísať nám</a>
+        <a class="btn btn--outline btn--xl" href="#" data-doplnit="telefón">[DOPLNIŤ: telefón]</a>
+      </div>
+    </section>
+  </div>
+
+  <footer class="footer">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <span class="logo logo--light">
+          <svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><path d="M4 10a6 6 0 0 1 6-6h50v16H20v40H4z" fill="#FAFAF9"/><path d="M5 5l15 15" stroke="#1C1917" stroke-width="2.5"/><rect x="27" y="27" width="33" height="33" rx="5" fill="#FDE047"/></svg>
+          <span class="logo__txt">Obloky.sk</span>
+        </span>
+        <span>Okná pre rodinné domy v&nbsp;Košickom a&nbsp;Prešovskom kraji, s&nbsp;montážou a&nbsp;prácami okolo nich.</span>
+      </div>
+      <div><strong>Kontakt</strong><span>[DOPLNIŤ: telefón]</span><span>[DOPLNIŤ: e-mail]</span></div>
+      <div><strong>Prevádzkovateľ</strong><span>[DOPLNIŤ: firma, IČO, sídlo]</span></div>
+      <div><strong>Právne</strong><a href="#" data-todo="stránka Ochrana osobných údajov">Ochrana osobných údajov</a><a href="#" data-todo="nastavenie cookies">Nastavenie cookies</a></div>
+    </div>
+    <span class="footer__copy">© 2026 Obloky.sk</span>
+  </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
