@@ -1,9 +1,9 @@
 /* Oblaky.sk. Mobile first, desktop od 960 px. Tokeny z design handoffu (README.md). */
 :root {
-  --accent: #2563eb;
-  --accent-dark: #1d4ed8;
-  --accent-tint: #dbeafe;
-  --accent-on-dark: #93c5fd;
+  --accent: #1d7caf;
+  --accent-dark: #196995;
+  --accent-tint: #e8f1f7;
+  --accent-on-dark: #7fc0e6;
   --on-accent: #ffffff;
   --ink: #1c1917;
   --muted: #57534e;
@@ -361,8 +361,8 @@ section { scroll-margin-top: 16px; }
   .footer__grid { grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; }
 }
 
-/* Na modrých plochách: biele orámovanie a text */
+/* Na modrých plochách: biely text (kontrast 4,6:1) */
 .cta .btn--outline { border-color: #fff; color: #fff; }
 .cta .btn--outline:hover { background: rgba(255, 255, 255, 0.14); color: #fff; }
 .cta .btn--dark:hover { color: #fff; }
-.vstup__right a { color: #fff; }
+.vstup__right a { color: var(--on-accent); }
