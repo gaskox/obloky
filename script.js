@@ -1,4 +1,4 @@
-/* Obloky.sk: vstup, menu, formulár, posúvací pás log, recenzie.
+/* Oblaky.sk: vstup, menu, formulár, posúvací pás log, recenzie.
    Bez knižníc. Stránka je celá v HTML, JS ju iba dopĺňa. */
 (function () {
   'use strict';
@@ -10,7 +10,7 @@
     rekonstrukcia: 'Kompletná rekonštrukcia domu',
     ine: 'Iné (byt, firma)'
   };
-  var KEY = 'obloky_objekt';
+  var KEY = 'oblaky_objekt';
 
   function safeGet(k) { try { return sessionStorage.getItem(k); } catch (e) { return null; } }
   function safeSet(k, v) { try { sessionStorage.setItem(k, v); } catch (e) {} }
@@ -145,6 +145,13 @@
       var idx = Math.round(list.scrollLeft / (items[0].getBoundingClientRect().width + 16));
       for (var j = 0; j < dots.children.length; j++) dots.children[j].classList.toggle('on', j === idx);
     }
+    var next = document.getElementById('rec-next');
+    if (next) next.addEventListener('click', function () {
+      var step = items[0].getBoundingClientRect().width + 16;
+      var idx = Math.round(list.scrollLeft / step) + 1;
+      if (idx >= items.length) idx = 0;
+      list.scrollTo({ left: idx * step, behavior: 'smooth' });
+    });
     list.addEventListener('scroll', upd, { passive: true });
     upd();
   })();

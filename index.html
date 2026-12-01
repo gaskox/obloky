@@ -3,11 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Obloky.sk | Okná pre rodinné domy, Košický a Prešovský kraj</title>
+<title>Oblaky.sk | Okná pre rodinné domy, Košický a Prešovský kraj</title>
 <meta name="description" content="Nové okná aj s prácami okolo nich. Demontáž, odvoz, montáž, tesnenie a murárske začistenie ostení robí 1 firma. Zameranie zadarmo, Košický a Prešovský kraj.">
 <!-- Pred spustením reklám a ostrým nasadením zmaž tento riadok. Kým sú v texte [DOPLNIŤ], stránka nemá byť v Google. -->
 <meta name="robots" content="noindex, nofollow">
-<link rel="icon" href="assets/logo-obloky.svg" type="image/svg+xml">
+<!-- Náhľad pri zdieľaní (WhatsApp, Messenger, FB). Pri zmene domény uprav adresy nižšie. -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="sk_SK">
+<meta property="og:site_name" content="Oblaky.sk">
+<meta property="og:title" content="Oblaky.sk | Nové okná aj s prácami okolo nich">
+<meta property="og:description" content="Demontáž, odvoz, montáž, tesnenie a murárske začistenie ostení robí 1 firma. Zameranie zadarmo, Košický a Prešovský kraj.">
+<meta property="og:url" content="https://obloky-sk-nahlad.netlify.app/">
+<meta property="og:image" content="https://obloky-sk-nahlad.netlify.app/assets/og-oblaky.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Rodinný dom s novými oknami, nápis Nové okná aj s prácami okolo nich">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/logo-oblaky.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&amp;display=swap">
@@ -20,10 +32,10 @@
 <div class="vstup" id="vstup" role="dialog" aria-modal="true" aria-labelledby="vstup-q">
   <div class="vstup__left">
     <span class="logo">
-      <svg width="32" height="32" viewBox="0 0 64 64" aria-hidden="true"><path d="M4 10a6 6 0 0 1 6-6h50v16H20v40H4z" fill="#1C1917"/><path d="M5 5l15 15" stroke="#FFFFFF" stroke-width="2.5"/><rect x="27" y="27" width="33" height="33" rx="5" fill="#FDE047"/></svg>
-      <span class="logo__txt">Obloky.sk</span>
+      <svg width="32" height="32" viewBox="0 0 64 64" aria-hidden="true"><path d="M4 10a6 6 0 0 1 6-6h50v16H20v40H4z" fill="#1C1917"/><path d="M5 5l15 15" stroke="#FFFFFF" stroke-width="2.5"/><rect x="27" y="27" width="33" height="33" rx="5" fill="#2563EB"/></svg>
+      <span class="logo__txt">Oblaky.sk</span>
     </span>
-    <a class="vstup__call-mobile btn btn--yellow btn--sm" href="#" data-doplnit="telefón">Zavolať</a>
+    <a class="vstup__call-mobile btn btn--accent btn--sm" href="#" data-doplnit="telefón">Zavolať</a>
     <div class="vstup__intro">
       <p class="vstup__region">Košický a&nbsp;Prešovský kraj</p>
       <p class="vstup__h">Okná do rodinného domu aj s&nbsp;prácami okolo nich</p>
@@ -57,12 +69,12 @@
     <div class="hero__shade"></div>
 
     <nav class="nav" aria-label="Hlavné menu">
-      <a class="nav__brand" href="#page" aria-label="Obloky.sk, na začiatok">
-        <svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><path d="M4 10a6 6 0 0 1 6-6h50v16H20v40H4z" fill="#1C1917"/><path d="M5 5l15 15" stroke="#FFFFFF" stroke-width="2.5"/><rect x="27" y="27" width="33" height="33" rx="5" fill="#FDE047"/></svg>
-        <span>Obloky.sk</span>
+      <a class="nav__brand" href="#page" aria-label="Oblaky.sk, na začiatok">
+        <svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><path d="M4 10a6 6 0 0 1 6-6h50v16H20v40H4z" fill="#1C1917"/><path d="M5 5l15 15" stroke="#FFFFFF" stroke-width="2.5"/><rect x="27" y="27" width="33" height="33" rx="5" fill="#2563EB"/></svg>
+        <span>Oblaky.sk</span>
       </a>
       <div class="nav__links" id="nav-links">
-        <a href="#recenzie" data-nav-recenzie hidden>Recenzie</a>
+        <a href="#recenzie" data-nav-recenzie>Recenzie</a>
         <a href="#co-robime">Čo robíme</a>
         <a href="#ako">Ako to funguje</a>
         <a href="#o-nas">O&nbsp;nás</a>
@@ -70,7 +82,7 @@
         <a class="nav__phone-in-menu" href="#" data-doplnit="telefón">[DOPLNIŤ: telefón]</a>
       </div>
       <a class="nav__phone" href="#" data-doplnit="telefón">[DOPLNIŤ: telefón]</a>
-      <a class="btn btn--yellow btn--nav" href="#kviz">Získať ponuku</a>
+      <a class="btn btn--accent btn--nav" href="#kviz">Získať ponuku</a>
       <button class="nav__burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
         <span></span><span></span><span></span>
       </button>
@@ -86,7 +98,7 @@
           <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Platba 60&nbsp;% a&nbsp;40&nbsp;%</li>
           <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Košický a&nbsp;Prešovský kraj</li>
         </ul>
-        <a class="btn btn--yellow btn--lg hero__call" href="#" data-doplnit="telefón">
+        <a class="btn btn--accent btn--lg hero__call" href="#" data-doplnit="telefón">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
           Zavolať [DOPLNIŤ: telefón]
         </a>
@@ -125,7 +137,7 @@
             <span>Súhlasím so spracovaním údajov na účel prípravy ponuky. <a href="#" data-todo="stránka Ochrana údajov">Ochrana údajov</a></span>
           </label>
           <span class="field__err field__err--consent" aria-live="polite"></span>
-          <button type="submit" class="btn btn--yellow btn--lg btn--block">Odoslať správu</button>
+          <button type="submit" class="btn btn--accent btn--lg btn--block">Odoslať správu</button>
           <p class="form-msg" id="form-msg" role="status" aria-live="polite" hidden></p>
         </form>
         <div class="form-ok" id="form-ok" hidden>
@@ -148,9 +160,8 @@
     </div>
   </section>
 
-  <!-- Recenzie sú skryté, kým nie sú skutočné Google recenzie. Zobraz: odstráň atribút hidden zo <section> aj z odkazu v menu (data-nav-recenzie).
-       Texty, mená a fotky nižšie sú len ukážka rozloženia a nesmú ísť živo. -->
-  <section class="recenzie" id="recenzie" aria-labelledby="rec-h" hidden>
+  <!-- Recenzie sú na náhľade zobrazené ako UKÁŽKA rozloženia (texty, mená a fotky sú zástupné). Pred ostrým spustením nahradiť skutočnými Google recenziami, inak skryť: pridať atribút hidden na <section> aj na odkaz v menu (data-nav-recenzie). -->
+  <section class="recenzie" id="recenzie" aria-labelledby="rec-h">
     <div class="head">
       <h2 id="rec-h">Čo o&nbsp;nás píšu na Google</h2>
       <p class="head__note">Ukážka rozloženia. Mená a&nbsp;fotky sú zástupné, texty a&nbsp;hodnotenie doplníme zo skutočných recenzií na Google.</p>
@@ -172,8 +183,11 @@
         <div class="rec__who"><img src="assets/recenzia-lucia.jpg" alt="" width="44" height="44"><span>Lucia, Prešov</span></div>
       </article>
     </div>
-    <div class="dots" id="rec-dots" aria-hidden="true"></div>
-    <a class="btn btn--yellow btn--lg rec__cta" href="#kviz">Chcem nezáväznú ponuku</a>
+    <div class="rec-nav">
+      <div class="dots" id="rec-dots" aria-hidden="true"></div>
+      <button type="button" class="rec-next" id="rec-next" aria-label="Ďalšia recenzia"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </div>
+    <a class="btn btn--accent btn--lg rec__cta" href="#kviz">Chcem nezáväznú ponuku</a>
   </section>
 
   <section class="okna" id="co-robime" aria-labelledby="okna-h">
@@ -229,13 +243,13 @@
         <li><span class="steps__n">2</span><span><strong>Zameriame a&nbsp;pošleme ponuku</strong><span>Zameranie u&nbsp;vás doma je zadarmo. Ponuka má rozpis každej položky.</span></span></li>
         <li><span class="steps__n">3</span><span><strong>Namontujeme</strong><span>V&nbsp;dohodnutom termíne. Montáž trvá [DOPLNIŤ: počet dní].</span></span></li>
       </ol>
-      <a class="btn btn--yellow btn--lg btn--block steps__cta" href="#kviz">Chcem nezáväznú ponuku</a>
+      <a class="btn btn--accent btn--lg btn--block steps__cta" href="#kviz">Chcem nezáväznú ponuku</a>
     </div>
   </section>
 
   <section class="onas" id="o-nas" aria-labelledby="onas-h">
     <div class="onas__copy">
-      <h2 id="onas-h">Za Obloky.sk stojí stavebná firma</h2>
+      <h2 id="onas-h">Za Oblaky.sk stojí stavebná firma</h2>
       <p>Sme stavebná firma z&nbsp;východného Slovenska. Okná montujeme sami, aj s&nbsp;prácami okolo nich, preto vieme, ako má vyzerať ostenie po montáži.</p>
       <p>Okná nám dodáva Fezanova z&nbsp;Prešova.</p>
       <div class="seller">
@@ -259,7 +273,7 @@
       <div class="pp"><div class="pp__pair"><div class="pp__a">Pred</div><div class="pp__b">Po</div></div><span>[DOPLNIŤ: obec, počet okien, profil]</span></div>
       <div class="pp"><div class="pp__pair"><div class="pp__a">Pred</div><div class="pp__b">Po</div></div><span>[DOPLNIŤ: obec, počet okien, profil]</span></div>
     </div>
-    <a class="btn btn--yellow btn--lg pp__cta" href="#kviz">Chcem nezáväznú ponuku</a>
+    <a class="btn btn--accent btn--lg pp__cta" href="#kviz">Chcem nezáväznú ponuku</a>
   </section>
 
   <section class="faq" id="otazky" aria-labelledby="faq-h">
@@ -295,8 +309,8 @@
     <div class="footer__grid">
       <div class="footer__brand">
         <span class="logo logo--light">
-          <svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><path d="M4 10a6 6 0 0 1 6-6h50v16H20v40H4z" fill="#FAFAF9"/><path d="M5 5l15 15" stroke="#1C1917" stroke-width="2.5"/><rect x="27" y="27" width="33" height="33" rx="5" fill="#FDE047"/></svg>
-          <span class="logo__txt">Obloky.sk</span>
+          <svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><path d="M4 10a6 6 0 0 1 6-6h50v16H20v40H4z" fill="#FAFAF9"/><path d="M5 5l15 15" stroke="#1C1917" stroke-width="2.5"/><rect x="27" y="27" width="33" height="33" rx="5" fill="#60A5FA"/></svg>
+          <span class="logo__txt">Oblaky.sk</span>
         </span>
         <span>Okná pre rodinné domy v&nbsp;Košickom a&nbsp;Prešovskom kraji, s&nbsp;montážou a&nbsp;prácami okolo nich.</span>
       </div>
@@ -304,7 +318,7 @@
       <div><strong>Prevádzkovateľ</strong><span>[DOPLNIŤ: firma, IČO, sídlo]</span></div>
       <div><strong>Právne</strong><a href="#" data-todo="stránka Ochrana osobných údajov">Ochrana osobných údajov</a><a href="#" data-todo="nastavenie cookies">Nastavenie cookies</a></div>
     </div>
-    <span class="footer__copy">© 2026 Obloky.sk</span>
+    <span class="footer__copy">© 2026 Oblaky.sk</span>
   </footer>
 </div>
 

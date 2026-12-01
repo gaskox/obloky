@@ -1,11 +1,11 @@
-# Obloky.sk: landing page
+# Oblaky.sk: landing page
 
 Statická stránka (HTML, CSS, JS), bez build kroku. Postavená podľa design handoffu v `../_design-v2/` (README.md a FLOW.md).
 
 ## Súbory
 - `index.html`: vstupná obrazovka (jedna otázka) aj hlavná stránka. Hlavná stránka je celá v HTML, vstup je vrstva navrchu.
 - `styles.css`, `script.js`: vzhľad a správanie (vstup, menu, formulár, pás log, recenzie).
-- `assets/`: fotky, logá, logo Obloky.
+- `assets/`: fotky, logá, logo Oblaky.
 
 ## Spustenie lokálne
 ```bash
